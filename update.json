@@ -1,8 +1,8 @@
 {
-  "versionCode": 96,
-  "versionName": "0.96-scroll-hook",
-  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.96-scroll-hook/callscribe-0.96-scroll-hook.apk",
-  "size": 29685741,
-  "sha256": "900ff037f867cf71a4934a166ab69cf37155e37e6429ce878dbc8ee6419709f7",
-  "notes": "0.96: хук после звонка, меньше подтормаживаний, таймауты зеркал обновлений"
+  "versionCode": 97,
+  "versionName": "0.97-transcribed-retry",
+  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.97-transcribed-retry/callscribe-0.97-transcribed-retry.apk",
+  "size": 29685745,
+  "sha256": "d5fffb79f8797ade5b0a1b81289152471b9d5f3c143a7621b7c8a2577fb33fe8",
+  "notes": "0.97: хук после звонка, меньше подтормаживаний при скролле, бейдж расшифровок, надёжная проверка обновлений"
 }
