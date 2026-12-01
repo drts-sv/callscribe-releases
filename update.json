@@ -1,8 +1,8 @@
 {
-  "versionCode": 90,
-  "versionName": "0.90-updates",
-  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.90-updates/callscribe-0.90-updates.apk",
-  "size": 29896403,
-  "sha256": "e89c40d96375f2999b2b6cc40b58e3699e7a068b43f4c60789862f298e141373",
-  "notes": "0.90: обновления из приложения, бейдж расшифровок, звезда важного, тексты удалённых записей"
+  "versionCode": 92,
+  "versionName": "0.92-scroll-jank",
+  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.92-scroll-jank/callscribe-0.92-scroll-jank.apk",
+  "size": 29918296,
+  "sha256": "1bbc1250e9975e6f8adb761a250592bf985d5cb6400c287f9ae1337a3646da81",
+  "notes": "0.92: хук после звонка, меньше подтормаживаний при скролле во время расшифровки"
 }
