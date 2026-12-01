@@ -1,7 +1,7 @@
 {
   "versionCode": 90,
   "versionName": "0.90-updates",
-  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.90-updates/callscribe.apk",
+  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.90-updates/callscribe-0.90-updates.apk",
   "size": 29896403,
   "sha256": "e89c40d96375f2999b2b6cc40b58e3699e7a068b43f4c60789862f298e141373",
   "notes": "0.90: обновления из приложения, бейдж расшифровок, звезда важного, тексты удалённых записей"
