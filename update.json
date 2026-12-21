@@ -1,8 +1,8 @@
 {
-  "versionCode": 97,
-  "versionName": "0.97-transcribed-retry",
-  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.97-transcribed-retry/callscribe-0.97-transcribed-retry.apk",
-  "size": 29685745,
-  "sha256": "d5fffb79f8797ade5b0a1b81289152471b9d5f3c143a7621b7c8a2577fb33fe8",
-  "notes": "0.97: хук после звонка, меньше подтормаживаний при скролле, бейдж расшифровок, надёжная проверка обновлений"
+  "versionCode": 105,
+  "versionName": "0.121-record",
+  "apk": "https://github.com/drts-sv/callscribe-releases/releases/download/v0.121-record/callscribe-0.121-record.apk",
+  "size": 28359289,
+  "sha256": "ace03c80d561b55078af8166b049ac72cc6eafab7f561d94d079118e93261d11",
+  "notes": "0.121: запись звонков через Shizuku, стерео по каналам, Material You 3 (карточки, чипы, волна в плеере, пузыри как в Telegram), удаление и копирование фраз расшифровки, размер текста 85-130 %"
 }
